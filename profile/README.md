@@ -76,7 +76,7 @@ Aqui não tem só código que deu certo. Tem também o que deu errado, por que d
 | 02 | 🖼️ Images | [ver](https://github.com/Docker-Journey/docker-learning/blob/main/02-images/01-imagens.md) | [ver-lab](https://github.com/docker-journey/docker-labs) | 💗 |
 | 03 | 📜 Dockerfile | [ver](https://github.com/Docker-Journey/docker-learning/blob/main/03-Dockerfile/01-dockerfile.md) | [ver-lab](https://github.com/Docker-Journey/01-docker-labs) | 💗 |
 | 04 | 💾 Volumes | [ver](https://github.com/Docker-Journey/docker-learning/tree/main/04-volume) | [ver-lab](https://github.com/Docker-Journey/01-docker-labs) | 💗 |
-| 05 | 🌐 Networks | [ver](https://github.com/docker-journey/docker-learning/tree/main/05-networks) | [ver-lab](https://github.com/Docker-Journey/01-docker-labs) | 💗 |
+| 05 | 🌐 Networks | [ver](https://github.com/Docker-Journey/docker-learning/tree/main/05-networking) | [ver-lab](https://github.com/Docker-Journey/docker-learning/tree/main/05-networking) | 💗 |
 | 06 | 🧩 Compose | [ver](https://github.com/docker-journey/docker-learning/tree/main/06-compose) | [ver-lab](https://github.com/Docker-Journey/01-docker-labs) | 🤍 |
 | 07 | 📮 Registries | [ver](https://github.com/docker-journey/docker-learning/tree/main/07-registries) | [ver-lab](https://github.com/Docker-Journey/01-docker-labs) | 🤍 |
 | 08 | 🔐 Security | [ver](https://github.com/docker-journey/docker-learning/tree/main/08-security) | [ver-lab](https://github.com/Docker-Journey/01-docker-labs) | 🤍 |
